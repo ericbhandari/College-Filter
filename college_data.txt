@@ -1,0 +1,1367 @@
+Adams State University,West,0.998252766,1040,23292,1484
+Adelphi University,Mid Atlantic,0.774620741,1200,54230,5168
+Adrian College,Midwest,0.759868421,1064,55669,1741
+Agnes Scott College,South,0.698461538,NULL,46602,1013
+Alabama A & M University,South,0.716006098,954,21924,5098
+Alabama State University,South,0.979912956,955,21938,3495
+Alaska Pacific University,West,0.96031746,NULL,38278,347
+Albertus Magnus College,New England,0.817269076,NULL,51559,1023
+Albion College,Midwest,0.692762858,NULL,64474,1511
+Albright College,Mid Atlantic,0.763130615,NULL,40552,1366
+Alcorn State University,South,0.389084872,1086,22940,2478
+Alderson Broaddus University,South,0.665322581,1030,42915,706
+Alfred University,Mid Atlantic,0.671632228,1188,52103,1460
+Alice Lloyd College,South,0.358187824,1029,27641,613
+Allegheny College,Mid Atlantic,0.754446111,1242,66972,1538
+Allen University,South,0.566315789,NULL,25002,563
+Alliance University,Mid Atlantic,0.996478873,989,41924,975
+Alma College,Midwest,0.687757909,NULL,57306,1310
+Alvernia University,Mid Atlantic,0.577732266,NULL,51011,2025
+Alverno College,Midwest,0.908408408,NULL,41238,858
+American College of the Building Arts,South,0.898550725,1140,32053,121
+American International College,New England,0.578706354,1025,50598,1269
+American University,Mid Atlantic,0.640916031,1381,56065,8158
+Amherst College,New England,0.087434817,1469,77411,1971
+Anderson University,Midwest,0.624459121,1070,46132,1137
+Anderson University,South,0.502882483,NULL,45040,2900
+Andrew College,South,0.513333333,1053,36954,266
+Andrews University,Midwest,0.815148783,1180,42156,NULL
+Angelo State University,South,0.700711238,1061,20712,5418
+Anna Maria College,New England,0.728463676,NULL,52960,1076
+Antioch College,Midwest,0.719047619,1135,50205,133
+Appalachian State University,South,0.846875,1255,20133,18486
+Aquinas College,Midwest,0.890363128,1092,46100,1155
+Arcadia University,Mid Atlantic,0.824166075,1184,54454,1703
+Arizona Christian University,South,0.759410802,1043,47850,1012
+Arizona State University Campus Immersion,South,0.863605879,NULL,26992,64216
+Arkansas State University,South,0.632904884,1149,21752,7478
+Arkansas Tech University,South,0.943711804,NULL,19857,6467
+Art Center College of Design,West,0.755600815,NULL,68087,2026
+Asbury University,South,0.774422735,NULL,44043,1335
+Ashland University,Midwest,0.700092635,1137,35126,2991
+Assumption University,New England,0.864858138,NULL,56939,1896
+Auburn University,South,0.711828813,NULL,32678,24782
+Auburn University at Montgomery,South,0.967988253,1069,20621,3742
+Augsburg University,Midwest,0.763687943,1074,54738,2346
+Augusta University,South,0.732818817,1195,22681,5136
+Augustana College,Midwest,0.69126506,NULL,57422,2317
+Augustana University,Midwest,0.718210013,1215,51506,1658
+Aurora University,Midwest,0.864237343,1062,35882,4076
+Austin College,South,0.427118644,1237,56336,1208
+Austin Peay State University,South,0.934296458,1085,23439,7490
+Ave Maria University,South,0.64048583,NULL,39343,1240
+Averett University,South,0.47718082,1033,49727,1094
+Avila University,Midwest,0.680038666,1050,31636,999
+Azusa Pacific University,West,0.94101336,1117,54720,3937
+Babson College,New England,0.253519144,1412,74300,2532
+Bacone College,South,0.545045045,891,30708,266
+Bais Binyomin Academy,Mid Atlantic,0.741935484,NULL,28636,40
+Baker College,Midwest,0.409918393,NULL,22251,4113
+Baker University,Midwest,0.990580848,1064,45984,1206
+Baldwin Wallace University,Midwest,0.790117647,1175,52158,2808
+Ball State University,Midwest,0.681657733,1124,24343,13896
+Barclay College,Midwest,0.541484716,NULL,35970,162
+Bard College,Mid Atlantic,0.612579763,NULL,75997,2036
+Barnard College,Mid Atlantic,0.114670515,1484,72919,3007
+Barry University,South,0.636935499,NULL,41754,2932
+Barton College,South,0.985995851,1054,45324,1045
+Bates College,New England,0.173111081,NULL,75680,1821
+Bay Path University,New England,0.754077792,1112,46404,1484
+Baylor University,South,0.566879851,1288,67495,15102
+Beacon College,South,0.56779661,NULL,62048,431
+Belhaven University,South,0.640179071,1106,36113,1632
+Bellarmine University,South,0.855014191,1191,57342,2356
+Bellin College,Midwest,0.852941176,1105,31509,356
+Belmont Abbey College,South,0.989136339,1107,31908,1426
+Belmont University,South,0.880798835,1272,56450,7050
+Beloit College,Midwest,0.672766087,1273,64529,956
+Bemidji State University,Midwest,0.749513808,1120,21352,3508
+Benedict College,South,0.855074018,NULL,26937,1894
+Benedictine College,Midwest,0.984970674,1243,47613,2073
+Benedictine University,Midwest,0.800206327,1168,45304,2174
+Bennett College,South,0.79228243,NULL,35832,207
+Bennington College,New England,0.669177289,NULL,78764,735
+Bentley University,New England,0.609386747,1335,71942,3942
+Berea College,South,0.330069124,1229,55656,1454
+Berklee College of Music,New England,0.551747867,NULL,65888,7126
+Berry College,South,0.698990284,1267,53663,2170
+Bet Medrash Gadol Ateret Torah,Mid Atlantic,0.842105263,NULL,15850,96
+Bethany College,Midwest,0.718690522,1017,49035,690
+Bethany College,South,0.735527359,1061,45760,531
+Bethany Global University,Midwest,0.948717949,NULL,28268,284
+Bethany Lutheran College,Midwest,0.614845938,NULL,38783,659
+Bethel College-North Newton,Midwest,0.706024096,1096,45322,478
+Bethel University,Midwest,0.9792,NULL,41114,1144
+Bethel University,Midwest,0.886829268,1188,53361,2298
+Bethel University,South,0.499534451,981,31078,2372
+Bethune-Cookman University,South,0.998386229,910,23794,2513
+Binghamton University,Mid Atlantic,0.441529861,1398,27411,14303
+Biola University,West,0.607717042,1228,57403,3592
+Birmingham-Southern College,South,0.659081674,1214,33920,1048
+Black Hills State University,Midwest,0.972503618,1065,20377,2042
+Blackburn College,Midwest,0.662251656,1020,34540,384
+Bloomfield College,Mid Atlantic,0.840336134,941,43583,1294
+Bloomsburg University of Pennsylvania,Mid Atlantic,0.901020724,NULL,23256,6719
+Bluefield State University,South,0.968596663,1020,17506,1334
+Bluefield University,South,0.7225,NULL,38279,628
+Bluffton University,Midwest,0.752186589,NULL,49386,718
+Boise State University,West,0.831288344,NULL,22693,17075
+Boston College,New England,0.190408071,1485,78200,9797
+Boston University,New England,0.186452532,1447,76389,17501
+Bowdoin College,New England,0.088150134,NULL,71880,1948
+Bowie State University,Mid Atlantic,0.870429892,932,22835,5279
+Bowling Green State University-Main Campus,Midwest,0.78731894,1131,23732,12779
+Bradley University,Midwest,0.758630923,1205,49471,4319
+Brandeis University,New England,0.391384238,1455,74091,3577
+Brenau University,South,0.891052632,1107,43858,1310
+Brescia University,South,0.53125,1094,37749,702
+Brevard College,South,0.447132616,NULL,42808,769
+Brewton-Parker College,South,0.797406807,990,32481,597
+Bridgewater College,South,0.750885478,1166,52587,1426
+Bridgewater State University,New England,0.863754082,1108,19576,8142
+Brigham Young University,West,0.591833218,1342,19220,31642
+Brigham Young University-Hawaii,West,0.876888218,1185,20221,2861
+Brigham Young University-Idaho,West,0.96567299,1129,12479,43532
+Brown University,New England,0.055145164,1517,80448,7125
+Bryan College of Health Sciences,Midwest,0.909090909,NULL,30943,560
+Bryant University,New England,0.73614889,1222,64342,3060
+Bryn Athyn College of the New Church,Mid Atlantic,0.90562249,1151,38707,243
+Bryn Mawr College,Mid Atlantic,0.393394279,NULL,73540,1422
+Bucknell University,Mid Atlantic,0.345023528,1387,75922,3714
+Buena Vista University,Midwest,0.659805603,1094,49252,1451
+Bushnell University,West,0.679824561,1056,44311,470
+Butler University,Midwest,0.80547588,1278,62950,4388
+Cabrini University,Mid Atlantic,0.80036855,1106,46588,1292
+Cairn University-Langhorne,Mid Atlantic,0.823182711,NULL,42603,807
+Caldwell University,Mid Atlantic,0.959645106,1155,47653,1624
+California College of the Arts,West,0.776255708,NULL,68296,1239
+California Institute of Technology,West,0.039152464,NULL,77718,987
+California Institute of the Arts,West,0.289763113,NULL,74931,959
+California Lutheran University,West,0.819351646,1200,55039,2588
+California Polytechnic State University-San Luis Obispo,West,0.329998167,NULL,28843,21090
+California State Polytechnic University-Humboldt,West,0.914587195,NULL,24219,5336
+California State Polytechnic University-Pomona,West,0.606243633,NULL,22108,26802
+California State University Maritime Academy,West,0.820895522,NULL,24845,880
+California State University-Bakersfield,West,0.852116102,NULL,18172,8870
+California State University-Channel Islands,West,0.930008654,NULL,24033,6459
+California State University-Chico,West,0.854727364,NULL,22469,14343
+California State University-Dominguez Hills,West,0.895944089,NULL,14579,15214
+California State University-East Bay,West,0.823574197,NULL,22134,12047
+California State University-Fresno,West,0.972752938,NULL,17014,21826
+California State University-Fullerton,West,0.594306602,NULL,14182,35502
+California State University-Long Beach,West,0.468520008,NULL,18699,33765
+California State University-Los Angeles,West,0.905416966,NULL,13712,23506
+California State University-Monterey Bay,West,0.928086974,NULL,15203,6588
+California State University-Northridge,West,0.881044978,NULL,19641,34436
+California State University-Sacramento,West,0.936844887,NULL,17561,29370
+California State University-San Bernardino,West,0.909703607,NULL,13365,16595
+California State University-San Marcos,West,0.933004433,NULL,23821,14937
+California State University-Stanislaus,West,0.947560976,NULL,17005,9161
+California University of Pennsylvania,Mid Atlantic,0.970760234,1050,26460,4314
+Calvary University,Midwest,0.593023256,1068,19191,232
+Calvin University,Midwest,0.750627195,1246,51965,2963
+Campbell University,South,0.87252535,1124,53393,3313
+Canisius College,Mid Atlantic,0.814612868,1174,39531,1807
+Capital University,Midwest,0.741701534,1134,NULL,2045
+Capitol Technology University,Mid Atlantic,0.465437788,NULL,41508,322
+Cardinal Stritch University,Midwest,0.889078498,1062,44055,602
+Carleton College,Midwest,0.175489577,1482,77433,2008
+Carlow University,Mid Atlantic,0.920498084,1057,42356,1244
+Carnegie Mellon University,Mid Atlantic,0.135366002,1520,76870,6880
+Carolina University,South,0.462686567,NULL,26935,471
+Carroll College,West,0.839226151,1200,51646,1084
+Carroll University,Midwest,0.704976568,1202,46321,2799
+Carson-Newman University,South,0.788689468,1112,41410,1601
+Carthage College,Midwest,0.75691631,1143,45228,2616
+Case Western Reserve University,Midwest,0.302389263,1483,71878,5697
+Castleton University,New England,0.872905599,1054,25496,1622
+Catawba College,South,0.561164166,1097,45711,1132
+Cazenovia College,Mid Atlantic,0.676106195,1067,53070,690
+Cedar Crest College,Mid Atlantic,0.687753447,1125,53414,1041
+Cedarville University,Midwest,0.622439211,1235,44019,3613
+Centenary College of Louisiana,South,0.631278539,1197,56169,514
+Centenary University,Mid Atlantic,0.976225854,1066,49199,1111
+Central College,Midwest,0.745231608,1121,33319,1106
+Central Connecticut State University,New England,0.748289578,1067,20520,7616
+Central Methodist University-College of Liberal Arts and Sciences,Midwest,0.989705882,1058,41884,1143
+Central Michigan University,Midwest,0.770805206,1120,26085,11323
+Central State University,Midwest,0.586357401,899,19674,6017
+Central Washington University,West,0.884461781,NULL,25200,9508
+Centre College,South,0.679781847,1381,58601,1315
+Chaminade University of Honolulu,West,0.900798935,NULL,40505,1536
+Champlain College,New England,0.624301676,NULL,60350,3170
+Chapman University,West,0.603722347,1318,71065,7469
+Charleston Southern University,South,0.572081218,1082,40591,2679
+Chatham University,Mid Atlantic,0.733865602,NULL,54414,1192
+Chestnut Hill College,Mid Atlantic,0.979114453,995,54837,1011
+Chicago State University,Midwest,0.47471384,NULL,21945,1496
+Chowan University,South,0.79252111,971,37547,920
+Christopher Newport University,South,0.885356023,1219,31340,4463
+Citadel Military College of South Carolina,South,0.863967611,NULL,30400,2682
+City College-Altamonte Springs,South,0.8,NULL,29605,218
+City College-Fort Lauderdale,South,0.854166667,NULL,26984,85
+Claflin University,South,0.624660446,NULL,32739,1773
+Claremont McKenna College,West,0.112393466,1487,66496,1414
+Clarion University of Pennsylvania,Mid Atlantic,0.992082826,NULL,20940,3071
+Clark Atlanta University,South,0.582426128,970,38413,3376
+Clark University,New England,0.480309165,1316,59182,2290
+Clarke University,Midwest,0.887836491,1065,50561,702
+Clarks Summit University,Mid Atlantic,0.582733813,NULL,35068,395
+Clarkson College,Midwest,0.96,NULL,24537,616
+Clarkson University,Mid Atlantic,0.745827985,1289,70442,2790
+Clayton State University,South,0.625610418,NULL,17743,5170
+Cleary University,Midwest,0.758656873,1059,35234,612
+Clemson University,South,0.492224562,1339,33004,21577
+Cleveland Institute of Art,Midwest,0.658798283,1142,59897,574
+Cleveland Institute of Music,Midwest,0.328947368,NULL,57443,208
+Cleveland State University,Midwest,0.912915001,1114,24364,10208
+Coastal Carolina University,South,0.791357147,1118,24910,9384
+Coe College,Midwest,0.726597113,NULL,59900,1347
+Coker University,South,0.97627965,1050,43333,834
+Colby College,New England,0.088730529,1471,76425,2262
+Colby-Sawyer College,New England,0.93069843,NULL,62719,780
+Colgate University,Mid Atlantic,0.171892816,1448,77580,3152
+College for Creative Studies,Midwest,0.538047138,NULL,58488,1431
+College of Charleston,South,0.76108182,1211,30219,9770
+College of Coastal Georgia,South,0.973532243,965,18595,2750
+College of Mount Saint Vincent,Mid Atlantic,0.821090909,1102,50145,2253
+College of Our Lady of the Elms,New England,0.679233227,1123,49563,1015
+College of Saint Benedict,Midwest,0.917888563,1170,62812,1535
+College of Saint Mary,Midwest,0.381930185,NULL,32500,599
+College of the Atlantic,New England,0.611428571,NULL,54437,369
+College of the Holy Cross,New England,0.428747307,1346,63132,3005
+College of the Ozarks,Midwest,0.205092593,1133,31428,1468
+Colorado College,West,0.142505695,NULL,77875,2235
+Colorado Mesa University,West,0.802400396,1088,22323,7904
+Colorado School of Mines,West,0.568790551,1399,36050,5440
+Colorado State University Pueblo,West,0.991723466,1046,22493,3092
+Colorado State University-Fort Collins,West,0.896409802,1205,27955,24344
+Columbia College,South,0.985915493,NULL,34315,1045
+Columbia College Chicago,Midwest,0.956359102,NULL,45539,6458
+Columbia International University,South,0.456273764,1049,37833,743
+Columbia University in the City of New York,Mid Atlantic,0.041302569,1528,70999,8832
+Columbus College of Art and Design,Midwest,0.943835616,NULL,45154,975
+Columbus State University,South,0.78521327,1043,20415,5986
+Compass College of Film and Media,Midwest,0.534883721,1005,26967,74
+Concord University,South,0.956296722,1042,18157,1345
+Concordia College at Moorhead,Midwest,0.71995765,1150,56594,1862
+Concordia University Texas,South,0.890353921,1025,46372,1707
+Concordia University-Chicago,Midwest,0.878113879,NULL,42257,1370
+Concordia University-Irvine,West,0.813782542,1174,53068,1580
+Concordia University-Nebraska,Midwest,0.847457627,1151,47238,1190
+Concordia University-Saint Paul,Midwest,0.678873239,NULL,31634,2985
+Concordia University-Wisconsin,Midwest,0.66816494,1150,47623,2628
+Connecticut College,New England,0.409528769,1416,77214,1811
+Converse University,South,0.819804505,NULL,32853,821
+Coppin State University,Mid Atlantic,0.479183673,920,14332,1785
+Corban University,West,0.375,1103,49141,861
+Cornell College,Midwest,0.81100141,1283,60359,1045
+Cornell University,Mid Atlantic,0.086850698,1510,77047,15451
+Cornerstone University,Midwest,0.913156526,1109,37413,1463
+Cornish College of the Arts,West,0.638138138,NULL,50544,428
+Cottey College,Midwest,0.605405405,1096,33941,303
+Covenant College,South,0.885390428,1222,50701,840
+Creighton University,Midwest,0.777464097,1300,58328,4455
+Criswell College,South,0.976744186,1120,22496,137
+Crown College,Midwest,0.650933041,NULL,42876,751
+Culinary Institute of America,Mid Atlantic,0.981031128,NULL,51479,2854
+Culver-Stockton College,Midwest,0.925449871,1102,41119,840
+Cumberland University,South,0.577637444,NULL,40257,1870
+CUNY Bernard M Baruch College,Mid Atlantic,0.505632841,NULL,13712,15483
+CUNY Brooklyn College,Mid Atlantic,0.513593049,NULL,13795,12567
+CUNY City College,Mid Atlantic,0.64064154,NULL,13782,11861
+CUNY Hunter College,Mid Atlantic,0.458963691,NULL,13636,17293
+CUNY John Jay College of Criminal Justice,Mid Atlantic,0.445830003,NULL,13895,12834
+CUNY Lehman College,Mid Atlantic,0.578879396,NULL,13682,11609
+CUNY Medgar Evers College,Mid Atlantic,0.858729707,NULL,14811,3824
+CUNY New York City College of Technology,Mid Atlantic,0.824978939,NULL,13703,13490
+CUNY Queens College,Mid Atlantic,0.607843137,NULL,13761,14859
+CUNY York College,Mid Atlantic,0.670155934,NULL,13567,5595
+Curry College,New England,0.803158706,1124,57496,2025
+Curtis Institute of Music,Mid Atlantic,0.048034934,NULL,24539,109
+D'Youville University,Mid Atlantic,0.924497556,1135,37215,1388
+Daemen University,Mid Atlantic,0.784354448,NULL,41533,1721
+Dakota State University,Midwest,0.856093979,1133,22413,1910
+Dakota Wesleyan University,Midwest,0.757402101,1113,39854,654
+Dartmouth College,New England,0.061715334,1508,80184,4533
+Davenport University,Midwest,0.9826546,NULL,32252,3901
+Davidson College,South,0.177960833,NULL,73175,1970
+Davis & Elkins College,South,0.776137761,NULL,43068,659
+Dean College,New England,0.735987002,NULL,60159,1203
+Defiance College,Midwest,0.62211615,1038,47356,516
+Delaware College of Art and Design,Mid Atlantic,0.97972973,NULL,34970,107
+Delaware State University,Mid Atlantic,0.588371117,NULL,22912,4179
+Delaware Valley University,Mid Atlantic,0.928263215,1157,56623,1644
+Delta State University,South,0.997780244,1020,21105,1716
+Denison University,Midwest,0.282665826,1353,72804,2312
+DePaul University,Midwest,0.694434918,NULL,56733,14059
+DePauw University,Midwest,0.646707638,1293,67574,1708
+DeSales University,Mid Atlantic,0.78221722,1180,55184,2265
+Dickinson College,Mid Atlantic,0.48083569,NULL,60470,2138
+Dickinson State University,Midwest,0.993464052,1014,19807,1166
+Dillard University,South,0.552197802,1060,33507,1200
+Doane University,Midwest,0.77197958,NULL,52170,1102
+Dominican University,Midwest,0.809362809,1060,43227,2034
+Dominican University New York,Mid Atlantic,0.755989912,1058,42823,1131
+Dominican University of California,West,0.929328622,1160,66179,1243
+Dordt University,Midwest,0.732288401,1199,47712,1411
+Drake University,Midwest,0.690746344,1311,59043,2857
+Drew University,Mid Atlantic,0.79700734,NULL,47597,1520
+Drexel University,Mid Atlantic,0.826269591,1317,59319,14308
+Drury University,Midwest,0.654181632,1249,42802,1340
+Duke University,South,0.058889805,1516,78176,6815
+Dunwoody College of Technology,Midwest,0.990384615,NULL,31909,1374
+Duquesne University,Mid Atlantic,0.842560883,1235,58521,5071
+Earlham College,Midwest,0.690777577,1259,61735,653
+East Carolina University,South,0.93889853,NULL,22526,21231
+East Central University,South,0.646766169,1034,17393,2552
+East Stroudsburg University of Pennsylvania,Mid Atlantic,0.933857236,1060,22754,4275
+East Tennessee State University,South,0.87399276,1135,23178,9768
+Eastern Connecticut State University,New England,0.731965443,NULL,27163,3767
+Eastern Illinois University,Midwest,0.717424773,1036,24506,4616
+Eastern Kentucky University,South,0.983450559,1084,23395,10987
+Eastern Mennonite University,South,0.952293578,1346,52686,916
+Eastern Michigan University,Midwest,0.846052782,1061,25802,12344
+Eastern Nazarene College,New England,0.640753828,1135,38283,491
+Eastern New Mexico University-Main Campus,South,0.325,1002,14319,2861
+Eastern Oregon University,West,0.976780186,NULL,22974,2397
+Eastern University,Mid Atlantic,0.687031083,NULL,49556,1665
+Eastern Washington University,West,0.970699433,NULL,21565,7589
+Ecclesia College,South,0.673469388,NULL,28210,144
+Eckerd College,South,0.703763441,NULL,64688,2026
+Edgewood College,Midwest,0.954924875,NULL,46361,1147
+Edinboro University of Pennsylvania,Mid Atlantic,0.923734385,1088,22017,2779
+Edward Waters University,South,0.801087304,NULL,26527,1079
+Elizabeth City State University,South,0.767862437,951,13562,1807
+Elizabethtown College,Mid Atlantic,0.794820717,1182,45667,1667
+Elmhurst University,Midwest,0.71291866,1145,50133,2791
+Elmira College,Mid Atlantic,0.937771346,NULL,49254,632
+Elon University,South,0.777111136,NULL,54519,6302
+Embry-Riddle Aeronautical University-Daytona Beach,South,0.724281285,1240,56196,6899
+Emerson College,New England,0.45280083,1325,74288,4113
+Emmanuel College,New England,0.738801054,1227,56676,1792
+Emmanuel College,South,0.778372591,1070,32328,786
+Emory & Henry College,South,0.872123894,NULL,51815,1072
+Emory University,South,0.156022816,1480,72884,7050
+Emporia State University,Midwest,0.88372093,NULL,19733,2859
+Endicott College,New England,0.772106825,NULL,54077,2912
+Erskine College,South,0.626666667,1041,53727,700
+Eureka College,Midwest,0.86659065,1017,39139,468
+Evangel University,Midwest,0.636437908,NULL,37907,1654
+Everglades University,South,0.604215457,NULL,37668,2212
+Fairfield University,New England,0.558071643,1315,69035,4548
+Fairleigh Dickinson University-Metropolitan Campus,Mid Atlantic,0.846429012,NULL,49246,2515
+Fairmont State University,South,0.987549519,1018,17689,2908
+Farmingdale State College,Mid Atlantic,0.72508935,1106,15236,8918
+Fashion Institute of Technology,Mid Atlantic,0.51678708,NULL,17027,7660
+Faulkner University,South,0.646007817,1042,36457,1696
+Fayetteville State University,South,0.820556227,923,16603,4986
+Felician University,Mid Atlantic,0.919809276,1020,48561,1903
+Ferris State University,Midwest,0.847709924,1047,24295,8810
+Ferrum College,South,0.764213046,1061,52197,860
+Finlandia University,Midwest,0.782135076,NULL,34697,400
+Fisher College,New England,0.723507076,952,49424,1086
+Fisk University,South,0.611072179,1167,35266,914
+Fitchburg State University,New England,0.852665495,1082,22908,3168
+Flagler College,South,0.740382828,1102,36055,2631
+Florida Agricultural and Mechanical University,South,0.352873695,1068,23895,7005
+Florida Atlantic University,South,0.780062033,1119,19375,23695
+Florida College,South,0.827205882,1091,30702,528
+Florida Gulf Coast University,South,0.892061955,1104,17425,13884
+Florida Institute of Technology,South,0.663425025,1254,58177,3219
+Florida International University,South,0.640131659,1155,19479,39936
+Florida Memorial University,South,0.567552128,NULL,30246,945
+Florida Polytechnic University,South,0.54566855,1295,19911,1337
+Florida Southern College,South,0.608792639,1268,54324,2741
+Florida State University,South,0.370705909,1280,22906,33368
+Fontbonne University,Midwest,0.781144781,1100,42135,656
+Fordham University,Mid Atlantic,0.583036197,1402,70340,9669
+Fort Hays State University,Midwest,0.903355033,NULL,18688,11024
+Fort Lewis College,West,0.927536232,1057,23428,3260
+Fort Valley State University,South,0.72256154,921,20160,2635
+Framingham State University,New England,0.83799101,1092,23678,3035
+Francis Marion University,South,0.861294584,1011,22562,2867
+Franciscan University of Steubenville,Midwest,0.684536996,1213,41280,2443
+Franklin and Marshall College,Mid Atlantic,0.375388601,NULL,77880,2137
+Franklin College,Midwest,0.946507237,1092,47871,880
+Franklin Pierce University,New England,0.885325265,NULL,58634,1277
+Franklin W Olin College of Engineering,New England,0.179713341,1537,75750,361
+Freed-Hardeman University,South,0.878814298,1180,34918,1422
+Fresno Pacific University,West,0.778625954,1100,38688,2668
+Friends University,Midwest,0.576670318,1065,41415,978
+Frostburg State University,Mid Atlantic,0.860508514,1089,25170,3289
+Furman University,South,0.713548927,1375,66814,2299
+Gallaudet University,Mid Atlantic,0.616915423,941,39166,998
+Gannon University,Mid Atlantic,0.835861778,1134,48394,2681
+Gardner-Webb University,South,0.78946438,1086,45023,1980
+Geneva College,Mid Atlantic,0.793681496,NULL,39964,1072
+George Fox University,West,0.825372757,1184,52463,2545
+George Mason University,South,0.912992644,1250,25643,26339
+George Washington University,Mid Atlantic,0.497099427,1419,62835,10929
+Georgetown College,South,0.745296671,NULL,54855,1228
+Georgetown University,Mid Atlantic,0.119837852,1488,59760,7395
+Georgia College & State University,South,0.876753723,1176,28032,5489
+Georgia Gwinnett College,South,0.930348259,1054,17382,10377
+Georgia Institute of Technology-Main Campus,South,0.15959862,1423,29364,16566
+Georgia Southern University,South,0.905129173,1091,23023,22404
+Georgia Southwestern State University,South,0.855844942,1082,19456,2018
+Georgia State University,South,0.999891837,1165,27211,28415
+Georgian Court University,Mid Atlantic,0.796013289,1121,46725,1314
+Gettysburg College,Mid Atlantic,0.563325814,1361,74460,2399
+Goldey-Beacom College,Mid Atlantic,0.628846154,NULL,34787,667
+Gonzaga University,West,0.761549757,1321,61828,4962
+Gordon College,New England,0.774281806,1267,52113,1336
+Gordon State College,South,0.876447876,1010,14346,2546
+Goshen College,Midwest,0.928498468,1163,44979,725
+Goucher College,Mid Atlantic,0.823421439,1251,52476,1054
+Governors State University,Midwest,0.520547945,951,20806,2698
+Graceland University-Lamoni,Midwest,0.666217127,1038,45160,922
+Grambling State University,South,0.724559833,942,24135,4405
+Grand Valley State University,Midwest,0.916506438,NULL,24861,19239
+Grand View University,Midwest,0.995467422,1032,41358,1532
+Greensboro College,South,0.881410256,NULL,32652,608
+Greenville University,Midwest,0.795431976,1008,42166,828
+Grinnell College,Midwest,0.105393323,1450,73244,1713
+Guilford College,South,0.82094483,1055,54171,1025
+Gustavus Adolphus College,Midwest,0.725717294,1330,61215,2251
+Gwynedd Mercy University,Mid Atlantic,0.905973451,1095,49175,1484
+Hamilton College,Mid Atlantic,0.140724947,1492,74670,2049
+Hamline University,Midwest,0.764300022,1140,52529,1787
+Hampden-Sydney College,South,0.368077055,1170,65088,851
+Hampshire College,New England,0.751492537,NULL,66592,465
+Hampton University,South,0.801243178,NULL,46189,2855
+Hannibal-LaGrange University,Midwest,0.650505051,1116,36584,543
+Hanover College,Midwest,0.727898967,1264,53520,1000
+Hardin-Simmons University,South,0.945882353,1068,44456,1459
+Harding University,South,0.541363636,1183,33168,3262
+Hartwick College,Mid Atlantic,0.956098998,1147,59521,1159
+Harvard University,New England,0.040113522,1534,74171,7938
+Harvey Mudd College,West,0.099852227,1533,63989,905
+Hastings College,Midwest,0.708894879,NULL,46351,923
+Haverford College,Mid Atlantic,0.178357089,1494,78043,1420
+Hawaii Pacific University,West,0.853197188,1183,50487,2726
+Heidelberg University,Midwest,0.863611264,1104,45158,1036
+Henderson State University,South,0.750105175,1084,25533,2205
+Hendrix College,South,0.683018868,1286,55218,1103
+Herzing University-Madison,Midwest,0.94095092,NULL,30972,1661
+High Point University,South,0.802780269,1218,56463,4871
+Hilbert College,Mid Atlantic,0.926386233,1006,33299,723
+Hiram College,Midwest,0.934224599,NULL,37132,849
+Hobart William Smith Colleges,Mid Atlantic,0.674307036,1285,76415,1639
+Hofstra University,Mid Atlantic,0.677569718,1288,62994,6004
+Hollins University,South,0.747171031,NULL,56542,713
+Holy Cross College,Midwest,0.85942492,1294,46064,445
+Holy Family University,Mid Atlantic,0.770298047,1075,34757,2141
+Holy Names University,West,0.953058321,NULL,54556,592
+Hood College,Mid Atlantic,0.767857143,NULL,56539,1202
+Hope College,Midwest,0.923777565,1240,50256,3055
+Hope International University,West,0.399723375,1090,44331,619
+Houghton University,Mid Atlantic,0.790674603,1193,46227,841
+Howard Payne University,South,0.592648162,NULL,41266,775
+Howard University,Mid Atlantic,0.352496938,1181,49250,8902
+Hult International Business School,New England,0.507023411,NULL,73658,638
+Huntingdon College,South,0.693011647,1111,39177,838
+Huntington University,Midwest,0.787740165,1108,38236,1002
+Husson University,New England,0.855460385,NULL,32057,2430
+Huston-Tillotson University,South,0.500266667,918,17640,990
+Illinois College,Midwest,0.747586599,1063,45289,1088
+Illinois Institute of Technology,Midwest,0.661094924,1328,65257,2889
+Illinois State University,Midwest,0.915386553,1125,31753,17632
+Illinois Wesleyan University,Midwest,0.452344266,1239,65676,1646
+Immaculata University,Mid Atlantic,0.795839381,1161,44550,1363
+Indiana Institute of Technology,Midwest,0.650080257,NULL,41167,1380
+Indiana State University,Midwest,0.936809475,NULL,23079,7653
+Indiana University of Pennsylvania-Main Campus,Mid Atlantic,0.942007687,1044,28307,6989
+Indiana University-Bloomington,Midwest,0.850423674,1298,26051,33995
+Indiana University-East,Midwest,0.805124224,1106,14685,2639
+Indiana University-Kokomo,Midwest,0.903508772,1096,11659,2612
+Indiana University-Northwest,Midwest,0.854819277,1056,13200,2941
+Indiana University-Purdue University-Indianapolis,Midwest,0.836119521,1152,21348,18707
+Indiana University-South Bend,Midwest,0.889427313,1085,15126,3791
+Indiana University-Southeast,Midwest,0.900549725,1115,13317,3427
+Indiana Wesleyan University-Marion,Midwest,0.919072165,1109,40361,2268
+Iona University,Mid Atlantic,0.925584906,1176,54268,2667
+Iowa State University,Midwest,0.911234465,1205,21746,25537
+Iowa Wesleyan University,Midwest,0.819013726,949,47506,717
+Ithaca College,Mid Atlantic,0.777314987,NULL,65274,4778
+Jackson State University,South,0.621118012,975,24637,4742
+Jacksonville State University,South,0.7634265,1030,22023,6992
+Jacksonville University,South,0.776166062,1135,56108,2627
+James Madison University,South,0.862533056,1233,28545,19743
+John A Gupton College,South,0.522727273,1054,19383,191
+John Brown University,South,0.528678304,1231,41492,1381
+John Carroll University,Midwest,0.881058423,1266,58709,2609
+John Paul the Great Catholic University,West,0.788530466,1152,45444,292
+Johns Hopkins University,Mid Atlantic,0.075211945,NULL,65544,5727
+Johnson & Wales University-Providence,New England,0.85630666,NULL,53210,4591
+Johnson C Smith University,South,0.445330296,NULL,26234,1122
+Johnson College,Mid Atlantic,0.966101695,NULL,26298,484
+Johnson University,South,0.673076923,1098,29203,657
+Judson University,Midwest,0.62398374,1054,40750,923
+Juniata College,Mid Atlantic,0.744278968,NULL,63876,1193
+Kalamazoo College,Midwest,0.795820896,1275,66172,1226
+Kansas City Art Institute,Midwest,0.599777035,NULL,53484,724
+Kansas State University,Midwest,0.956118917,NULL,25015,15372
+Kansas Wesleyan University,Midwest,0.676436782,NULL,43220,758
+Kean University,Mid Atlantic,0.791556145,1023,25272,10291
+Keene State College,New England,0.880942452,1079,29113,2930
+Keiser University-Ft Lauderdale,South,0.960679612,NULL,41424,17516
+Kennesaw State University,South,0.815870422,1150,24858,37743
+Kent State University at Kent,Midwest,0.873145214,1117,25976,20136
+Kentucky State University,South,0.651987921,NULL,17812,1660
+Kentucky Wesleyan College,South,0.67229978,1095,40639,774
+Kenyon College,Midwest,0.365478227,1443,71480,1868
+Kettering College,Midwest,0.252955083,1050,27193,567
+Kettering University,Midwest,0.855936972,1257,58080,1496
+Keuka College,Mid Atlantic,0.936380482,1144,51075,1118
+Keystone College,Mid Atlantic,0.821452365,1045,30519,1055
+King University,South,0.661853189,1084,44506,1301
+King's College,Mid Atlantic,0.958428061,NULL,54424,1750
+Knox College,Midwest,0.702384842,1276,62212,1140
+Kutztown University of Pennsylvania,Mid Atlantic,0.972529113,1095,28612,6484
+Kuyper College,Midwest,0.688679245,NULL,33225,92
+La Roche University,Mid Atlantic,0.981301939,1062,43776,932
+La Salle University,Mid Atlantic,0.813509797,NULL,44837,2656
+La Sierra University,West,0.660674982,1023,46046,1270
+Lafayette College,Mid Atlantic,0.407407407,1396,74008,2719
+LaGrange College,South,0.74822974,NULL,46379,580
+Laguna College of Art and Design,West,0.833046472,NULL,53081,735
+Lake Erie College,Midwest,0.547250859,1040,46763,644
+Lake Forest College,Midwest,0.644332263,1271,63691,1657
+Lake Superior State University,Midwest,0.732890917,1069,24374,1593
+Lakeland University,Midwest,0.801089918,NULL,43950,1396
+Lamar University,South,0.880567792,1012,21356,7881
+Lander University,South,0.690510949,1057,25497,3392
+Landmark College,New England,0.528784648,NULL,79200,403
+Lasell University,New England,0.850588235,1217,54503,1294
+Lawrence Technological University,Midwest,0.810677774,NULL,51676,1906
+Lawrence University,Midwest,0.749570003,1357,64260,1468
+Le Moyne College,Mid Atlantic,0.733985527,1224,49680,2604
+Le Moyne-Owen College,South,0.978798587,876,17212,613
+Lebanon Valley College,Mid Atlantic,0.776416032,1184,60168,1635
+Lee University,South,0.829432943,1169,31703,3412
+Lees-McRae College,South,0.592009004,1146,44130,869
+Lehigh University,Mid Atlantic,0.459700858,1422,71489,5446
+Lenoir-Rhyne University,South,0.857231277,NULL,53194,1458
+Lesley University,New England,0.869476547,NULL,48043,1685
+LeTourneau University,South,0.541921397,1250,45711,1623
+Lewis & Clark College,West,0.794527994,1345,71395,2096
+Lewis University,Midwest,0.712595685,1147,43142,3799
+Liberty University,South,0.992829021,NULL,39838,47179
+Life Pacific University,West,0.939655172,NULL,31462,419
+Life University,South,0.959119497,997,38970,908
+Limestone University,South,0.872318158,NULL,42297,1679
+Lincoln College,Midwest,0.742624619,776,30231,795
+Lincoln Memorial University,South,0.698956781,1102,37491,1575
+Lincoln University,Mid Atlantic,0.797511312,983,24134,1763
+Lindenwood University,Midwest,0.748435171,1138,31101,4599
+Linfield University,West,0.845907636,NULL,59946,1273
+Lipscomb University,South,0.739918177,1224,50331,2945
+Livingstone College,South,0.512988717,877,28238,890
+Lock Haven University,Mid Atlantic,0.94990458,1085,20675,2361
+Logan University,Midwest,0.655172414,NULL,21749,339
+Long Island University,Mid Atlantic,0.933191758,1219,51591,5909
+Longwood University,South,0.8997825,1098,29430,3200
+Loras College,Midwest,0.719558965,NULL,46488,1236
+Louisburg College,South,0.815789474,NULL,33513,501
+Louisiana State University and Agricultural & Mechanical College,South,0.708596592,1247,33592,26455
+Louisiana State University-Alexandria,South,0.582860744,1054,14397,3176
+Louisiana State University-Shreveport,South,0.907344633,1134,19291,2196
+Louisiana Tech University,South,0.658337649,1203,23174,7785
+Lourdes University,Midwest,0.752397559,1050,39043,811
+Loyola Marymount University,West,0.458230507,1354,59539,6999
+Loyola University Chicago,Midwest,0.769802242,1311,53851,11739
+Loyola University Maryland,Mid Atlantic,0.842127935,NULL,66352,3768
+Loyola University New Orleans,South,0.782696177,NULL,57177,3230
+Luther College,Midwest,0.760721443,1229,59775,1732
+Lycoming College,Mid Atlantic,0.747402365,1172,58086,1081
+Lynn University,South,0.830136225,1121,57262,2632
+Lyon College,South,0.272094926,1163,33415,576
+Macalester College,Midwest,0.312624364,1421,73771,2235
+Madonna University,Midwest,0.522559475,1034,37218,1954
+Magdalen College,New England,0.953488372,NULL,35456,67
+Maine College of Art & Design,New England,0.720720721,NULL,53673,407
+Malone University,Midwest,0.780288763,1085,42830,882
+Manchester University,Midwest,0.760790774,NULL,46592,977
+Manhattan College,Mid Atlantic,0.747906807,NULL,56460,3166
+Manhattan School of Music,Mid Atlantic,0.489855072,NULL,71175,489
+Manhattanville College,Mid Atlantic,0.829350387,1161,50645,1326
+Manna University,South,0.954545455,NULL,17237,168
+Manor College,Mid Atlantic,0.95257732,NULL,25609,537
+Mansfield University of Pennsylvania,Mid Atlantic,0.944007859,1061,22160,1487
+Maria College of Albany,Mid Atlantic,0.374468085,NULL,23229,715
+Marian University,Midwest,0.762711864,1050,38811,1144
+Marian University,Midwest,0.730879086,NULL,50130,2668
+Marietta College,Midwest,0.830909091,1082,50549,1124
+Marion Military Institute,South,0.453539823,1146,18568,314
+Marist College,Mid Atlantic,0.599499266,1282,60386,5097
+Marquette University,Midwest,0.862569146,1292,61292,7466
+Mars Hill University,South,0.795096322,NULL,46391,1018
+Marshall University,South,0.978043556,1085,19715,7175
+Martin Luther College,Midwest,0.913705584,1187,28000,736
+Maryland Institute College of Art,Mid Atlantic,0.857469015,NULL,59244,1539
+Marymount Manhattan College,Mid Atlantic,0.769083689,1168,58194,1713
+Marymount University,South,0.836631579,NULL,48583,1891
+Maryville College,South,0.681906615,1187,50811,975
+Maryville University of Saint Louis,Midwest,0.915378128,1132,43856,5627
+Marywood University,Mid Atlantic,0.818575364,1118,49379,1719
+Massachusetts College of Art and Design,New England,0.786683107,NULL,30744,1723
+Massachusetts College of Liberal Arts,New England,0.909555069,NULL,23508,851
+Massachusetts Institute of Technology,New England,0.041064982,NULL,63681,4629
+Massachusetts Maritime Academy,New England,0.900834106,NULL,30709,1431
+Mayville State University,Midwest,0.60989011,1050,18995,866
+McDaniel College,Mid Atlantic,0.866772945,NULL,62020,1741
+McKendree University,Midwest,0.776770538,NULL,46130,1436
+McMurry University,South,0.783527697,1147,43389,1115
+McNeese State University,South,0.687572143,1116,21296,5202
+McPherson College,Midwest,0.846153846,NULL,44885,825
+MCPHS University,New England,0.977094511,1245,54367,3664
+Medaille University,Mid Atlantic,0.699879227,NULL,38895,1276
+Menlo College,West,0.697750703,NULL,64663,743
+Mercer University,South,0.754061936,1338,53755,4699
+Mercy College,Mid Atlantic,0.857827229,1061,29251,5860
+Mercy College of Ohio,Midwest,0.409722222,960,26179,1215
+Mercyhurst University,Mid Atlantic,0.823786283,NULL,56006,2594
+Meredith College,South,0.698710434,1228,51227,1411
+Merrimack College,New England,0.80304919,NULL,61163,4001
+Messiah University,Mid Atlantic,0.773799837,1230,50939,2350
+Methodist University,South,0.785861359,1178,44518,1512
+Metropolitan College of New York,Mid Atlantic,0.772727273,NULL,33888,356
+Metropolitan State University,Midwest,0.666153846,NULL,23914,5689
+Metropolitan State University of Denver,West,0.888200955,1037,21062,15625
+Miami University-Oxford,Midwest,0.885995332,1280,34499,16868
+Michigan State University,Midwest,0.832510369,1220,20623,38424
+Michigan Technological University,Midwest,0.857480413,1256,30572,5701
+MidAmerica Nazarene University,Midwest,0.646520147,1035,49211,1008
+Middle Georgia State University,South,0.993867539,1066,15986,6745
+Middle Tennessee State University,South,0.684009249,1133,21437,17713
+Middlebury College,New England,0.134470015,1466,76946,2837
+Midland University,Midwest,0.637492608,1076,47552,1200
+Midway University,South,0.77744511,1098,40816,1168
+Midwestern State University,South,0.945973759,NULL,20142,4832
+Millersville University of Pennsylvania,Mid Atlantic,0.963693116,1110,24459,6093
+Milligan University,South,0.603488372,1197,46899,770
+Millikin University,Midwest,0.748114136,1106,52565,1719
+Mills College,West,0.79811098,1395,47187,438
+Millsaps College,South,0.680630631,1208,57505,635
+Milwaukee Institute of Art & Design,Midwest,0.682743837,NULL,50226,896
+Milwaukee School of Engineering,Midwest,0.667182663,1284,55803,2554
+Minneapolis College of Art and Design,Midwest,0.655172414,NULL,54485,667
+Minnesota State University Moorhead,Midwest,0.71714922,1120,22319,3778
+Minnesota State University-Mankato,Midwest,0.694796633,1120,21060,11500
+Minot State University,Midwest,0.88384755,1055,17425,2248
+Misericordia University,Mid Atlantic,0.891025641,NULL,49642,1763
+Mississippi College,South,0.489952971,1185,35853,2244
+Mississippi State University,South,0.7611679,1228,25795,18451
+Mississippi University for Women,South,0.992890995,1083,20480,1834
+Mississippi Valley State University,South,0.786053883,900,20315,1316
+Missouri Southern State University,Midwest,0.968731563,1083,16181,3593
+Missouri State University-Springfield,Midwest,0.93851532,1146,22720,14210
+Missouri University of Science and Technology,Midwest,0.853967106,1345,23352,5668
+Missouri Valley College,Midwest,0.658838599,970,35117,1447
+Mitchell College,New England,0.779853777,NULL,48719,508
+Molloy College,Mid Atlantic,0.793265466,1235,45103,3248
+Monmouth College,Midwest,0.656373713,1210,52167,750
+Monmouth University,Mid Atlantic,0.835404483,1161,53733,4057
+Montana State University,West,0.730040013,1176,22358,14329
+Montana Technological University,West,0.898368883,1172,21266,1467
+Montclair State University,Mid Atlantic,0.906104542,1110,23180,15993
+Montreat College,South,0.902389078,1164,41765,851
+Moore College of Art and Design,Mid Atlantic,0.58131177,NULL,64305,357
+Moravian University,Mid Atlantic,0.780925063,NULL,61984,1871
+Morehead State University,South,0.89829529,NULL,20803,5210
+Morehouse College,South,0.651840085,1150,35735,2554
+Morgan State University,Mid Atlantic,0.871048574,971,23375,7027
+Morningside University,Midwest,0.738000611,NULL,47588,1188
+Mount Aloysius College,Mid Atlantic,0.923734854,NULL,37850,1035
+Mount Holyoke College,New England,0.523042055,1430,59800,2214
+Mount Marty University,Midwest,0.673728814,1098,42909,666
+Mount Mary University,Midwest,0.623637888,1000,43441,659
+Mount Mercy University,Midwest,0.809859155,NULL,50045,1280
+Mount Saint Joseph University,Midwest,0.631620868,1162,40167,1087
+Mount Saint Mary College,Mid Atlantic,0.914511494,1087,49158,1560
+Mount Saint Mary's University,West,0.901169591,NULL,56544,1898
+Mount St. Mary's University,Mid Atlantic,0.817532468,NULL,58866,2009
+Mount Vernon Nazarene University,Midwest,0.872250423,1120,44567,1490
+Muhlenberg College,Mid Atlantic,0.677513356,1306,67048,2052
+Multnomah University,West,0.59375,NULL,45716,334
+Murray State University,South,0.851596675,1156,21358,6744
+Muskingum University,Midwest,0.856230032,NULL,42387,1501
+National Louis University,Midwest,0.970355731,NULL,23485,3485
+Nazareth College,Mid Atlantic,0.856296296,NULL,52115,2050
+Nebraska Wesleyan University,Midwest,0.818109294,1246,49581,1686
+Neumann University,Mid Atlantic,0.84204447,1002,50920,1682
+Nevada State College,West,0.790243902,NULL,22649,4110
+New College of Florida,South,0.741818182,1236,19193,632
+New England College,New England,0.999831989,NULL,57233,1261
+New England Institute of Technology,New England,0.684645287,1053,45361,1739
+New Jersey City University,Mid Atlantic,0.906552095,1015,25165,5146
+New Jersey Institute of Technology,Mid Atlantic,0.691397478,1314,29862,8377
+New Mexico Institute of Mining and Technology,South,0.967196819,1233,20876,1201
+New Mexico Military Institute,South,0.407207207,NULL,16920,374
+New Mexico State University-Main Campus,South,0.572556841,1040,19510,10674
+New York Institute of Technology,Mid Atlantic,0.80351514,1218,51103,3345
+New York University,Mid Atlantic,0.129610436,1507,75348,28556
+Newberry College,South,0.574074074,1027,43042,1226
+Newman University,Midwest,0.716546763,1085,41922,865
+Niagara University,Mid Atlantic,0.92199559,1160,47719,2764
+Nicholls State University,South,0.971850485,1135,21100,5181
+Nichols College,New England,0.847697218,1076,52126,1204
+Norfolk State University,South,0.886440678,969,25288,5004
+North Carolina A & T State University,South,0.573485693,1038,18332,11327
+North Carolina Central University,South,0.760189229,1010,24739,5323
+North Carolina State University at Raleigh,South,0.47484696,1361,24406,24999
+North Carolina Wesleyan University,South,0.28018018,984,45109,1362
+North Central College,Midwest,0.684025489,1156,54526,2384
+North Central University,Midwest,0.940325497,NULL,39360,868
+North Dakota State University-Main Campus,Midwest,0.954562201,1151,22482,9932
+North Greenville University,South,0.697355036,1097,39201,1609
+North Park University,Midwest,0.671354552,1055,39934,1834
+Northeastern Illinois University,Midwest,0.621065019,NULL,24339,4547
+Northeastern State University,South,0.994572592,1048,18039,5212
+Northeastern University,New England,0.183788741,1500,75732,15645
+Northern Arizona University,South,0.783541706,NULL,28480,23772
+Northern Illinois University,Midwest,0.704450934,NULL,26275,11819
+Northern Kentucky University,South,0.802923007,1146,17112,8982
+Northern Michigan University,Midwest,0.712650694,NULL,24567,6330
+Northern State University,Midwest,0.798209927,1086,21971,1344
+Northern Vermont University,New England,0.753920081,NULL,25214,1320
+Northland College,Midwest,0.576601671,1148,51734,520
+Northwest Missouri State University,Midwest,0.855803381,1104,20745,4760
+Northwest Nazarene University,West,0.881463243,1112,44443,1172
+Northwest University,West,0.959830867,1164,45863,754
+Northwestern College,Midwest,0.830204778,1163,46659,1030
+Northwestern Oklahoma State University,South,0.593023256,1028,18658,1408
+Northwestern State University of Louisiana,South,0.962814339,1015,23156,7513
+Northwestern University,Midwest,0.069716181,1529,81058,8691
+Northwood University,Midwest,0.833481745,NULL,43919,2092
+Norwich University,New England,0.867682927,NULL,60418,2924
+Notre Dame College,Midwest,0.82388664,1008,43654,1141
+Notre Dame of Maryland University,Mid Atlantic,0.650881057,NULL,58673,781
+Nova Southeastern University,South,0.925014895,1187,50279,6578
+Oakland City University,Midwest,0.726177437,1061,38495,584
+Oakland University,Midwest,0.920901832,1117,23229,13538
+Oakwood University,South,0.718501703,NULL,37238,1353
+Oberlin College,Midwest,0.343399075,1419,79296,2942
+Occidental College,West,0.382448037,1422,72382,1952
+Oglethorpe University,South,0.812911726,1223,50012,1408
+Ohio Dominican University,Midwest,0.535469108,NULL,43220,823
+Ohio Northern University,Midwest,0.68895293,1203,50110,2187
+Ohio State University-Main Campus,Midwest,0.571828807,1345,27817,45986
+Ohio University-Main Campus,Midwest,0.885519717,1200,27672,17899
+Ohio Wesleyan University,Midwest,0.740181269,1230,62620,1338
+Oklahoma City University,South,0.792353823,1200,46199,1425
+Oklahoma State University-Main Campus,South,0.683654187,1166,24239,19841
+Oklahoma Wesleyan University,South,0.539149888,1022,41218,780
+Old Dominion University,South,0.962314147,1126,26170,18429
+Olivet College,Midwest,0.885,1019,44592,838
+Olivet Nazarene University,Midwest,0.605509267,1105,48838,2599
+Oral Roberts University,South,0.849850746,1123,45170,3186
+Oregon Institute of Technology,West,0.90616155,1193,24778,3257
+Oregon State University,West,0.887745521,1232,28582,27038
+Otis College of Art and Design,West,0.798161121,1237,66930,1191
+Ottawa University-Ottawa,Midwest,0.531683766,966,48695,786
+Otterbein University,Midwest,0.828951088,1134,45208,2180
+Our Lady of the Lake University,South,0.657767607,989,39593,1188
+Pace University,Mid Atlantic,0.876225045,1219,60887,7820
+Pacific Lutheran University,West,0.883850932,1247,57587,2331
+Pacific Northwest College of Art,West,0.975274725,NULL,58607,384
+Pacific Union College,West,0.577302632,NULL,45003,799
+Pacific University,West,0.910414828,1177,64365,1638
+Paine College,South,0.520094563,NULL,26041,241
+Palm Beach Atlantic University,South,0.898595944,1139,51321,2274
+Paul Quinn College,South,0.873769024,NULL,14492,384
+Pennsylvania Academy of the Fine Arts,Mid Atlantic,0.836065574,NULL,58969,121
+Pennsylvania College of Art and Design,Mid Atlantic,0.513368984,NULL,38290,222
+Pepperdine University,West,0.527119359,1342,77912,3706
+Pfeiffer University,South,0.717602996,1070,45440,744
+Piedmont University,South,0.669962335,1129,42329,1213
+Pittsburg State University,Midwest,0.936371841,1070,19036,4292
+Pitzer College,West,0.183079434,NULL,58504,1168
+Plymouth State University,New England,0.916715286,NULL,28186,3486
+Point Loma Nazarene University,West,0.836601307,1256,52834,3170
+Point Park University,Mid Atlantic,0.823238973,1077,47613,2567
+Point University,South,0.465629053,1004,33344,794
+Pomona College,West,0.066351119,1520,70094,1747
+Portland State University,West,0.984254264,1099,21620,15674
+Prairie View A & M University,South,0.770028136,966,25513,8444
+Pratt Institute-Main,Mid Atlantic,0.678616511,1315,69670,3869
+Presbyterian College,South,0.709775967,1123,54590,931
+Prescott College,South,0.993197279,NULL,44892,383
+Presentation College,Midwest,0.937304075,1019,35400,547
+Princeton University,Mid Atlantic,0.043802027,1517,68044,5236
+Providence College,New England,0.579836463,1246,70462,4141
+Purdue University Fort Wayne,Midwest,0.832029299,1114,18756,5708
+Purdue University Northwest,Midwest,0.763591433,1098,15347,6396
+Purdue University-Main Campus,Midwest,0.688101487,1328,22590,37658
+Queens University of Charlotte,South,0.691978304,1159,51239,1418
+Quincy University,Midwest,0.597972973,1162,43004,966
+Quinnipiac University,New England,0.881249205,NULL,67592,6243
+Radford University,South,0.953148525,1054,25021,6437
+Ramapo College of New Jersey,Mid Atlantic,0.701010101,1197,23579,4859
+Randall University,South,0.553299492,977,27426,279
+Randolph College,South,0.937984496,1071,40972,475
+Randolph-Macon College,South,0.838222222,NULL,57343,1490
+Reed College,West,0.438088445,NULL,77309,1521
+Regent University,South,0.407061069,1130,30130,4246
+Regis College,New England,0.890589993,NULL,56979,1237
+Regis University,West,0.813727135,1174,51079,2616
+Reinhardt University,South,0.703960396,NULL,41522,1051
+Rensselaer Polytechnic Institute,Mid Atlantic,0.530174877,1450,75824,5579
+Rhode Island College,New England,0.848273942,NULL,16272,5128
+Rhode Island School of Design,New England,0.186840995,1399,75520,2044
+Rhodes College,South,0.568822866,1388,65940,1983
+Rice University,South,0.094841592,1534,69557,4240
+Richard Bland College,South,0.721659919,NULL,19928,1243
+Rider University,Mid Atlantic,0.819474463,1194,58498,3174
+Ringling College of Art and Design,South,0.68729334,NULL,68123,1661
+Ripon College,Midwest,0.797666935,1153,58042,790
+Rivier University,New England,0.836779108,NULL,47773,1394
+Roanoke College,South,0.8037553,1166,63473,1837
+Robert Morris University,Mid Atlantic,0.939545092,NULL,47004,2986
+Roberts Wesleyan University,Mid Atlantic,0.873880597,1154,45375,1085
+Rochester Institute of Technology,Mid Atlantic,0.713634083,1369,66396,13085
+Rochester University,Midwest,0.98089172,NULL,33462,842
+Rockford University,Midwest,0.6678487,1014,43892,956
+Rockhurst University,Midwest,0.666570188,1139,53456,1921
+Rocky Mountain College,West,0.806590258,1097,42238,807
+Roger Williams University,New England,0.90983707,NULL,56219,4090
+Rollins College,South,0.486859317,NULL,67946,2501
+Roosevelt University,Midwest,0.922903135,1030,45697,2585
+Rose-Hulman Institute of Technology,Midwest,0.774029982,1385,71664,2075
+Rosemont College,Mid Atlantic,0.800218341,1084,32094,425
+Rowan University,Mid Atlantic,0.837721932,1181,31040,14925
+Russell Sage College,Mid Atlantic,0.73089172,NULL,47846,1192
+Rust College,South,0.376006133,NULL,16700,768
+Rutgers University-New Brunswick,Mid Atlantic,0.718203365,1359,24777,35827
+Sacred Heart University,New England,0.661217721,NULL,63194,6699
+Saginaw Valley State University,Midwest,0.778097983,1069,22586,6522
+Saint Ambrose University,Midwest,0.724094881,1147,47560,2220
+Saint Anselm College,New England,0.775892189,1234,61939,1952
+Saint Augustine's University,South,0.747559027,NULL,30917,1239
+Saint Cloud State University,Midwest,0.943235572,1085,19875,6054
+Saint Edward's University,South,0.921659919,NULL,59776,2867
+Saint Elizabeth University,Mid Atlantic,0.736966825,NULL,46660,688
+Saint Francis University,Mid Atlantic,0.733397964,NULL,55004,1699
+Saint Johns University,Midwest,0.886511025,1213,62219,1533
+Saint Joseph's College of Maine,New England,0.805760709,1125,54309,1066
+Saint Joseph's University,Mid Atlantic,0.830890504,1229,63959,4112
+Saint Leo University,South,0.706623042,1063,38889,6456
+Saint Louis University,Midwest,0.700471855,1355,63757,7277
+Saint Martin's University,West,0.716170373,1103,54082,1347
+Saint Mary-of-the-Woods College,Midwest,0.70320197,1048,43387,784
+Saint Mary's College,Midwest,0.830710336,1195,61344,1375
+Saint Mary's College of California,West,0.700823162,NULL,61577,2190
+Saint Mary's University of Minnesota,Midwest,0.97794581,NULL,51410,1216
+Saint Michael's College,New England,0.858838491,NULL,63368,1415
+Saint Norbert College,Midwest,0.851487583,1275,53063,1919
+Saint Peter's University,Mid Atlantic,0.928435478,1070,46773,2017
+Saint Vincent College,Mid Atlantic,0.730256898,1103,51823,1383
+Saint Xavier University,Midwest,0.847943445,NULL,40895,3087
+Salem College,South,0.901878914,1060,37195,346
+Salem State University,New England,0.900111341,NULL,25446,5046
+Salisbury University,Mid Atlantic,0.86464699,NULL,25092,6455
+Salve Regina University,New England,0.734326019,NULL,62243,2140
+Sam Houston State University,South,0.965818622,1041,23209,18288
+Samford University,South,0.838747925,1236,51314,3604
+San Diego State University,West,0.37904227,NULL,16194,30991
+San Francisco Conservatory of Music,West,0.464454976,NULL,69637,228
+San Francisco State University,West,0.929150016,NULL,23297,22563
+San Jose State University,West,0.843664794,NULL,24198,28190
+Santa Clara University,West,0.539826686,1418,72321,5887
+Sarah Lawrence College,Mid Atlantic,0.584681042,1376,74388,1499
+Savannah College of Art and Design,South,0.807764517,NULL,57722,12542
+School of the Art Institute of Chicago,Midwest,0.809768638,NULL,70532,2795
+Schreiner University,South,0.837837838,1073,43090,967
+Scripps College,West,0.295392954,1456,77774,1091
+Seattle Pacific University,West,0.919476944,1178,63197,2611
+Seattle University,West,0.82117344,1246,64819,4233
+Seton Hall University,Mid Atlantic,0.766110091,1298,62269,5924
+Seton Hill University,Mid Atlantic,0.738077496,NULL,51276,1635
+Shaw University,South,0.65338809,NULL,29758,986
+Shenandoah University,South,0.743501529,NULL,48810,2122
+Shepherd University,South,0.964125561,1087,17804,2299
+Shippensburg University of Pennsylvania,Mid Atlantic,0.931166667,1075,28491,4676
+Shorter University,South,0.812010444,1072,34357,1183
+Siena College,Mid Atlantic,0.828312202,NULL,59829,3454
+Siena Heights University,Midwest,0.684420772,NULL,39807,1640
+Sierra Nevada University,West,0.666666667,1050,49689,276
+Simmons College of Kentucky,South,0.576470588,820,19330,163
+Simmons University,New England,0.835324232,1268,49666,1746
+Simpson College,Midwest,0.908270677,1166,55610,1167
+Simpson University,West,0.669464848,NULL,49249,805
+Skidmore College,Mid Atlantic,0.305923407,1373,75141,2676
+Slippery Rock University of Pennsylvania,Mid Atlantic,0.794975689,1081,18684,6823
+Smith College,New England,0.29914248,1456,72636,2566
+Soka University of America,West,0.524084778,1296,39206,435
+Sonoma State University,West,0.937346669,NULL,16072,6560
+South Carolina State University,South,0.875851021,937,29823,2063
+South Dakota School of Mines and Technology,Midwest,0.804844291,1266,24661,1976
+South Dakota State University,Midwest,0.874263942,1119,22303,8651
+Southeast Missouri State University,Midwest,0.793012616,NULL,21219,7306
+Southeastern Louisiana University,South,0.989350373,NULL,21636,10106
+Southeastern Oklahoma State University,South,0.736969697,1042,17625,2832
+Southeastern University,South,0.449190283,1112,40990,5296
+Southern Adventist University,South,0.743991641,NULL,37017,2303
+Southern Arkansas University Main Campus,South,0.626022041,1094,23732,2795
+Southern California Institute of Architecture,West,0.648584906,1295,64108,252
+Southern Connecticut State University,New England,0.829311763,NULL,25602,6584
+Southern Illinois University-Carbondale,Midwest,0.951481322,1086,29247,7973
+Southern Illinois University-Edwardsville,Midwest,0.98065592,1072,24338,9903
+Southern Methodist University,South,0.531271916,1448,76600,6894
+Southern New Hampshire University,New England,0.920688298,NULL,27322,119248
+Southern Oregon University,West,0.897020387,1103,18393,3208
+Southern University and A & M College,South,0.588820021,943,24045,5178
+Southern University at New Orleans,South,0.792867982,NULL,19443,1293
+Southern Utah University,West,0.88726829,1149,19958,9297
+Southern Virginia University,South,0.99512987,1103,31000,1066
+Southern Wesleyan University,South,0.566088117,1079,37208,941
+Southwest Minnesota State University,Midwest,0.910287081,NULL,20989,1982
+Southwestern Adventist University,South,0.575068244,1031,33292,818
+Southwestern Assemblies of God University,South,0.854103343,1013,34300,1469
+Southwestern College,Midwest,0.691330344,1015,48886,1145
+Southwestern Oklahoma State University,South,0.941233141,1050,21765,3541
+Southwestern University,South,0.510405718,1267,58972,1500
+Spalding University,South,0.897841727,1045,40042,683
+Spartanburg Methodist College,South,0.803962461,NULL,30206,1039
+Spelman College,South,0.507605583,NULL,39222,2417
+Spring Arbor University,Midwest,0.599431818,NULL,42167,1109
+Spring Hill College,South,0.715231788,1019,56502,989
+Springfield College,New England,0.769015072,1222,54939,2056
+St Bonaventure University,Mid Atlantic,0.781081081,1174,52697,1742
+St Catherine University,Midwest,0.748878924,1133,51940,2546
+St Lawrence University,Mid Atlantic,0.565459076,1326,74641,2227
+St Olaf College,Midwest,0.474283954,1381,65010,2955
+St. Francis College,Mid Atlantic,0.852495544,1121,34472,2364
+St. John Fisher University,Mid Atlantic,0.710963455,1196,48687,2586
+St. John's College,Mid Atlantic,0.531540848,1376,50439,473
+St. John's College,South,0.627192982,1358,47410,368
+St. John's University-New York,Mid Atlantic,0.851424465,1210,54899,10058
+St. Joseph's University-New York,Mid Atlantic,0.797662527,1165,36095,3753
+St. Mary's College of Maryland,Mid Atlantic,0.773328691,1256,30817,1507
+St. Mary's University,South,0.884552846,NULL,42657,2083
+St. Thomas Aquinas College,Mid Atlantic,0.892025406,1159,48015,1051
+St. Thomas University,South,0.708624017,971,50484,1797
+Stanford University,West,0.039480089,1528,70869,7645
+State University of New York at New Paltz,Mid Atlantic,0.461384394,1243,25446,6142
+State University of New York at Oswego,Mid Atlantic,0.796466158,1182,24314,6095
+Stephen F Austin State University,South,0.831263603,1076,24550,9515
+Stephens College,Midwest,0.636632201,1086,37566,409
+Sterling College,Midwest,0.473970474,1095,40641,599
+Stetson University,South,0.916414687,1207,62841,2826
+Stevens Institute of Technology,Mid Atlantic,0.526943463,1446,72603,4053
+Stevenson University,Mid Atlantic,0.908824193,NULL,52452,2959
+Stillman College,South,0.757983193,NULL,24540,721
+Stockton University,Mid Atlantic,0.845365776,1154,28450,8359
+Stonehill College,New England,0.720044327,NULL,62472,2371
+Stony Brook University,Mid Atlantic,0.480580024,1393,25860,17900
+Suffolk University,New England,0.880282629,1188,57831,4187
+SUNY at Albany,Mid Atlantic,0.679896544,1190,26681,12556
+SUNY at Fredonia,Mid Atlantic,0.907455013,1197,24184,3540
+SUNY at Purchase College,Mid Atlantic,0.754138868,1242,28021,3369
+SUNY Brockport,Mid Atlantic,0.764487179,1147,22929,5668
+SUNY Buffalo State University,Mid Atlantic,0.845401012,1045,18970,6024
+SUNY College at Geneseo,Mid Atlantic,0.738547732,1250,26361,4450
+SUNY College at Old Westbury,Mid Atlantic,0.765662259,1165,15718,3936
+SUNY College at Plattsburgh,Mid Atlantic,0.679637606,1154,25919,4286
+SUNY College at Potsdam,Mid Atlantic,0.813333333,NULL,23895,2346
+SUNY College of Agriculture and Technology at Cobleskill,Mid Atlantic,0.810077519,1064,25031,1806
+SUNY College of Environmental Science and Forestry,Mid Atlantic,0.653197158,NULL,29020,1576
+SUNY College of Technology at Alfred,Mid Atlantic,0.820936639,NULL,24734,3400
+SUNY College of Technology at Canton,Mid Atlantic,0.952087912,1078,20316,2778
+SUNY College of Technology at Delhi,Mid Atlantic,0.884083045,NULL,24768,2486
+SUNY Cortland,Mid Atlantic,0.604991243,1169,25424,5974
+SUNY Maritime College,Mid Atlantic,0.740522325,1201,27369,1399
+SUNY Morrisville,Mid Atlantic,0.808444319,NULL,26314,1939
+SUNY Oneonta,Mid Atlantic,0.696076459,NULL,25943,5374
+SUNY Polytechnic Institute,Mid Atlantic,0.7725242,1229,18402,1924
+Susquehanna University,Mid Atlantic,0.766344725,NULL,66639,2112
+Swarthmore College,Mid Atlantic,0.077851214,1504,73689,1643
+Sweet Briar College,South,0.80033557,1175,39985,451
+Syracuse University,Mid Atlantic,0.59193085,1328,74518,14515
+Tabor College,Midwest,0.544721408,NULL,45134,555
+Tarleton State University,South,0.56807732,1050,21849,11666
+Taylor University,Midwest,0.728522337,NULL,50059,1713
+Temple University,Mid Atlantic,0.72332384,NULL,32954,25596
+Tennessee Technological University,South,0.791484716,NULL,23757,8186
+Tennessee Wesleyan University,South,0.596153846,1064,35219,962
+Texas A & M International University,South,0.543796314,992,14898,6352
+Texas A & M University-College Station,South,0.642826132,1275,31242,56006
+Texas A & M University-Commerce,South,0.866615414,1051,23353,7517
+Texas A & M University-Corpus Christi,South,0.912766547,1081,23035,7969
+Texas A & M University-Kingsville,South,0.928687196,1006,22574,4755
+Texas A&M University-Central Texas,South,0.959183673,NULL,13809,1771
+Texas A&M University-San Antonio,South,0.727442905,1031,20399,6234
+Texas A&M University-Texarkana,South,0.960142772,1053,22050,1762
+Texas Lutheran University,South,0.629277567,NULL,43811,1400
+Texas Southern University,South,0.630471859,919,23898,5726
+Texas State University,South,0.699900235,1088,25449,33175
+Texas Tech University,South,0.678634909,1209,24618,32414
+Texas Wesleyan University,South,0.575308021,1012,47527,1454
+Texas Woman's University,South,0.957049486,1060,19976,9035
+Thaddeus Stevens College of Technology,Mid Atlantic,0.887755102,NULL,14869,1175
+The Catholic University of America,Mid Atlantic,0.860050891,NULL,67366,2891
+The College of Idaho,West,0.562933025,1181,45560,1118
+The College of New Jersey,Mid Atlantic,0.619840277,1270,24171,6491
+The College of Saint Rose,Mid Atlantic,0.763314917,NULL,49272,1778
+The College of Saint Scholastica,Midwest,0.73694298,1205,51880,2134
+The College of Wooster,Midwest,0.60626229,1336,67110,1960
+The Cooper Union for the Advancement of Science and Art,Mid Atlantic,0.146751307,NULL,58042,869
+The Evergreen State College,West,0.99459946,1119,24865,1819
+The Juilliard School,Mid Atlantic,0.074295474,NULL,76505,487
+The King's College,Mid Atlantic,0.43818002,1273,58268,355
+The New England Conservatory of Music,New England,0.432773109,NULL,55840,405
+The New School,Mid Atlantic,0.662953795,NULL,57823,7373
+The Pennsylvania State University,Mid Atlantic,0.922646505,1260,34174,72229
+The University of Alabama,South,0.789043163,1244,31050,30725
+The University of Findlay,Midwest,0.835959482,1130,48309,2204
+The University of Montana,West,0.821374257,1126,20680,7026
+The University of Montana-Western,West,0.333333333,NULL,18488,1283
+The University of Tampa,South,0.535497204,1184,48220,9838
+The University of Tennessee Southern,South,0.921568627,1058,41099,741
+The University of Tennessee-Chattanooga,South,0.856842382,1149,23093,9970
+The University of Tennessee-Knoxville,South,0.749373098,1303,32498,24957
+The University of Tennessee-Martin,South,0.751177484,1119,21040,4743
+The University of Texas at Arlington,South,0.927022842,1115,24266,32658
+The University of Texas at Austin,South,0.287452518,1371,28571,40506
+The University of Texas at Dallas,South,0.872120183,NULL,28002,21416
+The University of Texas at El Paso,South,0.999803014,NULL,18962,20008
+The University of Texas at San Antonio,South,0.904998619,1119,19461,29151
+The University of Texas at Tyler,South,0.93877551,1136,21156,6752
+The University of Texas Permian Basin,South,0.646864686,1034,20947,3443
+The University of Texas Rio Grande Valley,South,0.938968442,NULL,14970,26402
+The University of the Arts,Mid Atlantic,0.851508121,NULL,52730,1395
+The University of the South,South,0.602594906,1318,64630,1725
+The University of West Florida,South,0.528060046,1164,18622,8881
+Thiel College,Mid Atlantic,0.880357143,1067,48691,767
+Thomas Aquinas College,West,0.831417625,1284,38380,497
+Thomas Jefferson University,Mid Atlantic,0.780915287,1235,56938,3727
+Thomas More University,South,0.96432553,NULL,43452,1446
+Thomas University,South,0.288393904,1012,26057,688
+Tiffin University,Midwest,0.737403359,NULL,43668,1824
+Toccoa Falls College,South,0.618885097,1094,32877,784
+Tougaloo College,South,0.558118361,992,17173,563
+Touro University,Mid Atlantic,0.769472362,NULL,33552,4329
+Towson University,Mid Atlantic,0.87921832,1134,19718,17817
+Transylvania University,South,0.919681177,1250,55219,970
+Trevecca Nazarene University,South,0.776996805,NULL,35689,1814
+Trine University,Midwest,0.784995206,1159,48017,2254
+Trinity College,New England,0.377476352,1409,76698,2143
+Trinity College of Florida,South,0.467153285,984,25813,199
+Trinity International University-Illinois,Midwest,0.914209115,1038,47164,476
+Trinity University,South,0.337211718,1392,62596,2509
+Trinity Washington University,Mid Atlantic,0.972862958,NULL,32102,1383
+Trocaire College,Mid Atlantic,0.474426808,NULL,24527,1048
+Troy University,South,0.9527047,1082,21376,10916
+Truett McConnell University,South,0.688151659,1110,34382,838
+Truman State University,Midwest,0.609882006,1278,21858,3318
+Tufts University,New England,0.114302199,1506,78983,6628
+Tulane University of Louisiana,South,0.096320703,1431,78326,8700
+Tusculum University,South,0.77027027,1092,40726,1065
+Tuskegee University,South,0.34197976,1080,41991,2184
+Union College,Mid Atlantic,0.470281124,1366,75653,2072
+Union College,Midwest,0.984764543,1082,37738,574
+Union College,South,0.564315353,1017,39252,776
+Union University,South,0.528947368,1259,54562,1850
+United States Air Force Academy,West,0.124326174,1382,NULL,4181
+United States Coast Guard Academy,New England,0.192753623,1292,NULL,1049
+United States Merchant Marine Academy,New England,0.252096143,1252,9715,1006
+United States Military Academy,New England,0.106628449,1355,NULL,4594
+United States Naval Academy,Mid Atlantic,0.084475868,1324,NULL,4528
+Unity College,New England,0.914226662,NULL,19378,1981
+University at Buffalo,Mid Atlantic,0.700878049,1276,26550,21303
+University of Akron Main Campus,Midwest,0.849542383,NULL,24958,10811
+University of Alabama at Birmingham,South,0.885351923,1266,26248,13284
+University of Alabama in Huntsville,South,0.73672375,1300,24869,7358
+University of Alaska Anchorage,West,0.690469251,NULL,20548,7284
+University of Alaska Fairbanks,West,0.646932953,1169,19621,4108
+University of Alaska Southeast,West,0.5625,NULL,16275,999
+University of Arizona,South,0.872693228,1230,27985,36560
+University of Arkansas,South,0.826716988,1188,23843,24001
+University of Arkansas at Little Rock,South,0.576862124,1119,20260,5025
+University of Arkansas at Pine Bluff,South,0.675250053,902,18873,2444
+University of Baltimore,Mid Atlantic,0.894339623,1040,25160,1579
+University of Bridgeport,New England,0.731376518,1040,52363,1733
+University of California-Berkeley,West,0.144404172,NULL,37510,31811
+University of California-Davis,West,0.487545914,NULL,33396,31637
+University of California-Irvine,West,0.288188976,NULL,30173,29438
+University of California-Los Angeles,West,0.107736094,NULL,29153,32122
+University of California-Merced,West,0.865973447,NULL,30144,8321
+University of California-Riverside,West,0.653800881,NULL,30569,22817
+University of California-San Diego,West,0.342042133,NULL,32719,33339
+University of California-Santa Barbara,West,0.291780653,NULL,34738,23081
+University of California-Santa Cruz,West,0.586384634,NULL,37040,17864
+University of Central Arkansas,South,0.923724616,1133,21408,7763
+University of Central Florida,South,0.363731121,1271,21605,59710
+University of Central Missouri,Midwest,0.757789536,NULL,20098,6407
+University of Central Oklahoma,South,0.813045475,1085,24564,11420
+University of Charleston,South,0.697076613,NULL,44740,2118
+University of Cincinnati-Main Campus,Midwest,0.848302619,1267,26819,27188
+University of Colorado Boulder,West,0.795821462,1292,31442,30414
+University of Colorado Colorado Springs,West,0.952689076,NULL,22367,9634
+University of Colorado Denver/Anschutz Medical Campus,West,0.720474078,1156,22842,11042
+University of Connecticut,New England,0.608409375,1337,34149,18362
+University of Dallas,South,0.583567134,1271,59600,1496
+University of Dayton,Midwest,0.80633762,1246,62220,8555
+University of Delaware,Mid Atlantic,0.723490956,1260,26131,18707
+University of Denver,West,0.636291531,1324,71341,5771
+University of Detroit Mercy,Midwest,0.932356257,1172,38881,2385
+University of Dubuque,Midwest,0.764304462,NULL,47628,1582
+University of Evansville,Midwest,0.749521989,1179,52225,1554
+University of Florida,South,0.313216167,1396,21295,34044
+University of Georgia,South,0.399831757,1386,27510,30032
+University of Hartford,New England,0.787948585,1185,59070,3915
+University of Hawaii at Hilo,West,0.921724138,1040,20727,2630
+University of Hawaii at Manoa,West,0.699801091,1175,23192,13839
+University of Hawaii-West Oahu,West,0.946164199,1028,16758,2651
+University of Health Sciences and Pharmacy in St. Louis,Midwest,0.910815939,1185,49252,254
+University of Holy Cross,South,0.75,1000,23846,530
+University of Houston,South,0.655226944,1235,24014,37553
+University of Houston-Clear Lake,South,0.911879532,1071,27188,6747
+University of Houston-Downtown,South,0.948438517,NULL,21607,13515
+University of Houston-Victoria,South,0.533450704,NULL,21013,2956
+University of Idaho,West,0.813837375,1119,21553,6861
+University of Illinois Chicago,Midwest,0.788030363,1212,24382,22011
+University of Illinois Springfield,Midwest,0.794871795,1140,23892,2441
+University of Illinois Urbana-Champaign,Midwest,0.596621352,1422,31102,33889
+University of Indianapolis,Midwest,0.778537252,NULL,46267,3954
+University of Iowa,Midwest,0.862084336,1236,25376,21198
+University of Jamestown,Midwest,0.757911392,1062,36031,992
+University of Kansas,Midwest,0.92497545,1219,25021,18427
+University of Kentucky,South,0.940124453,1232,30672,21358
+University of La Verne,West,0.71942446,1028,60612,3686
+University of Louisiana at Lafayette,South,0.783456624,1105,22737,12612
+University of Louisiana at Monroe,South,0.698887765,1108,21829,5376
+University of Louisville,South,0.746942737,1182,28984,13815
+University of Lynchburg,South,0.968729852,NULL,55718,1614
+University of Maine,New England,0.964584029,1180,25127,9246
+University of Maine at Farmington,New England,0.966857871,NULL,22999,1380
+University of Maine at Fort Kent,New England,0.99875,NULL,16444,784
+University of Maine at Presque Isle,New England,0.99875,NULL,16470,983
+University of Mary,Midwest,0.787859008,NULL,31444,2185
+University of Mary Hardin-Baylor,South,0.993418798,1084,44214,3176
+University of Mary Washington,South,0.819176447,1244,28642,3624
+University of Maryland Eastern Shore,Mid Atlantic,0.819016393,NULL,23095,1758
+University of Maryland-Baltimore County,Mid Atlantic,0.811953484,1312,15880,10747
+University of Maryland-College Park,Mid Atlantic,0.520275791,1426,26915,30368
+University of Massachusetts-Amherst,New England,0.655312647,1362,26579,23947
+University of Massachusetts-Boston,New England,0.788988586,1182,28706,11949
+University of Massachusetts-Dartmouth,New England,0.922209696,1144,29588,5618
+University of Massachusetts-Lowell,New England,0.845673577,1261,22152,12546
+University of Memphis,South,0.952064897,NULL,23803,14591
+University of Miami,South,0.284933128,1402,69206,11928
+University of Michigan-Ann Arbor,Midwest,0.201534931,NULL,31300,32063
+University of Michigan-Dearborn,Midwest,0.68766274,1180,21531,6193
+University of Michigan-Flint,Midwest,0.738622233,1141,21703,4372
+University of Minnesota-Crookston,Midwest,0.481605351,NULL,23749,1574
+University of Minnesota-Duluth,Midwest,0.795421436,1220,25227,8084
+University of Minnesota-Morris,Midwest,0.760595647,NULL,24552,1189
+University of Minnesota-Twin Cities,Midwest,0.734471211,1370,27508,30734
+University of Mississippi,South,0.896625877,1201,25492,15994
+University of Missouri-Columbia,Midwest,0.765451267,1263,27518,23092
+University of Missouri-Kansas City,Midwest,0.759814778,1239,22643,6762
+University of Missouri-St Louis,Midwest,0.566142764,1225,24972,5718
+University of Mobile,South,0.640924464,NULL,37823,1112
+University of Montevallo,South,0.900865266,1131,26709,2184
+University of Mount Olive,South,0.825775656,1022,33560,1891
+University of Mount Union,Midwest,0.797381901,1115,45175,1865
+University of Nebraska at Kearney,Midwest,0.903225806,1097,23361,4289
+University of Nebraska at Omaha,Midwest,0.87246344,1100,19834,12010
+University of Nebraska-Lincoln,Midwest,0.810745429,1219,24616,19448
+University of Nevada-Las Vegas,West,0.834779271,NULL,19519,24835
+University of Nevada-Reno,West,0.881647384,1153,23594,16274
+University of New England,New England,0.899895068,NULL,57631,2224
+University of New Hampshire-Main Campus,New England,0.866568915,1215,34157,11429
+University of New Haven,New England,0.941296729,1200,58684,4970
+University of New Mexico-Main Campus,South,0.972677596,1135,20184,15092
+University of New Orleans,South,0.805787325,1089,21169,5629
+University of North Alabama,South,0.899706745,NULL,21507,5165
+University of North Carolina at Asheville,South,0.816263736,1233,20515,3084
+University of North Carolina at Chapel Hill,South,0.203985886,1214,24498,19722
+University of North Carolina at Charlotte,South,0.794461357,1184,23364,23708
+University of North Carolina at Greensboro,South,0.908376963,1172,19181,14889
+University of North Carolina at Pembroke,South,0.918429545,1003,17316,6179
+University of North Carolina School of the Arts,South,0.297501893,1236,22045,935
+University of North Carolina Wilmington,South,0.679837893,1259,25235,14161
+University of North Dakota,Midwest,0.890305267,1154,23529,8998
+University of North Florida,South,0.774868783,1113,16874,13862
+University of North Georgia,South,0.811560694,1139,17196,16515
+University of North Texas,South,0.814224797,1127,22558,32590
+University of North Texas at Dallas,South,0.899159664,958,16966,3298
+University of Northern Colorado,West,0.911347518,1104,24783,6683
+University of Northern Iowa,Midwest,0.857921207,1147,20990,7812
+University of Northwestern-St Paul,Midwest,0.823321555,NULL,45257,1599
+University of Notre Dame,Midwest,0.150664072,1490,76883,8950
+University of Oklahoma-Norman Campus,South,0.852292413,1249,30260,20800
+University of Oregon,West,0.934248051,NULL,28863,18489
+University of Pennsylvania,Mid Atlantic,0.058652276,1523,65330,10644
+University of Pittsburgh-Pittsburgh Campus,Mid Atlantic,0.683072725,1370,34777,19961
+University of Portland,West,0.811856526,1287,65498,3565
+University of Puget Sound,West,0.882985075,1293,60204,1866
+University of Redlands,West,0.829684997,1231,62643,2596
+University of Rhode Island,New England,0.76462856,1200,31539,13850
+University of Richmond,South,0.287710498,NULL,72285,3098
+University of Rochester,Mid Atlantic,0.405464872,1455,77995,6417
+University of Saint Francis-Fort Wayne,Midwest,0.993953137,1066,41644,1724
+University of Saint Joseph,New England,0.782511211,1109,52626,895
+University of Saint Katherine,West,0.784810127,NULL,41488,242
+University of Saint Mary,Midwest,0.809418283,NULL,43137,791
+University of San Diego,West,0.527013821,NULL,68002,5601
+University of San Francisco,West,0.709234758,1305,72280,5937
+University of Science and Arts of Oklahoma,South,0.634508349,NULL,19284,841
+University of Scranton,Mid Atlantic,0.802875645,1200,63802,3433
+University of Sioux Falls,Midwest,0.766514333,NULL,31216,1306
+University of South Alabama,South,0.707793856,1132,22139,8631
+University of South Carolina Aiken,South,0.835176991,1051,20205,2813
+University of South Carolina Beaufort,South,0.837209302,NULL,23189,1847
+University of South Carolina-Columbia,South,0.615626115,1286,28856,26430
+University of South Carolina-Lancaster,South,0.875881523,NULL,18017,728
+University of South Carolina-Salkehatchie,South,0.720867209,NULL,20215,405
+University of South Carolina-Sumter,South,0.837837838,NULL,17547,573
+University of South Carolina-Union,South,0.894915254,NULL,19694,264
+University of South Carolina-Upstate,South,0.756999654,1065,23482,4496
+University of South Dakota,Midwest,0.87008427,1122,23245,5328
+University of South Florida,South,0.493783762,1245,21248,36681
+University of Southern California,West,0.125072152,1484,67045,20619
+University of Southern Indiana,Midwest,0.964054823,1139,19946,6031
+University of Southern Maine,New England,0.869927738,1112,17748,4668
+University of Southern Mississippi,South,0.957912819,1135,24119,10597
+University of St Francis,Midwest,0.682337992,1060,43586,1519
+University of St Thomas,Midwest,0.755257684,1222,60092,6030
+University of St Thomas,South,0.984210526,1123,42402,2603
+University of the Cumberlands,South,0.850252641,1070,24319,4379
+University of the Incarnate Word,South,0.942215802,1042,43915,4689
+University of the Ozarks,South,0.553701773,1061,34732,775
+University of the Pacific,West,0.793046509,1265,57004,3269
+University of the Sciences,Mid Atlantic,0.613230854,1215,44520,1311
+University of Toledo,Midwest,0.965227939,1192,25257,12016
+University of Tulsa,South,0.752433703,1231,60129,2698
+University of Utah,West,0.949677631,1257,20616,24850
+University of Valley Forge,Mid Atlantic,0.819711538,NULL,40325,473
+University of Vermont,New England,0.635118745,1351,33877,11081
+University of Virginia-Main Campus,Mid Atlantic,0.207437827,1457,32289,17041
+University of Virginia's College at Wise,South,0.833661417,1113,23170,1102
+University of Washington-Seattle Campus,West,0.570203258,NULL,25020,31367
+University of West Alabama,South,0.743339831,1017,22525,2310
+University of West Georgia,South,0.696974281,1058,23563,8572
+University of Wisconsin-Eau Claire,Midwest,0.77462845,1170,20603,9633
+University of Wisconsin-Green Bay,Midwest,0.914327379,1100,17334,6475
+University of Wisconsin-La Crosse,Midwest,0.738502901,1170,17776,9230
+University of Wisconsin-Madison,Midwest,0.603540284,1359,26993,33506
+University of Wisconsin-Milwaukee,Midwest,0.889583754,1100,20966,18322
+University of Wisconsin-Oshkosh,Midwest,0.898873768,1065,18338,8419
+University of Wisconsin-Parkside,Midwest,0.749671772,1085,16490,3244
+University of Wisconsin-Platteville,Midwest,0.875678821,1150,18859,6124
+University of Wisconsin-River Falls,Midwest,0.86244597,1120,18190,4730
+University of Wisconsin-Stevens Point,Midwest,0.901604938,1120,18966,7103
+University of Wisconsin-Stout,Midwest,0.91390593,1150,20256,6480
+University of Wisconsin-Superior,Midwest,0.76232687,1085,18758,2075
+University of Wisconsin-Whitewater,Midwest,0.829675252,1085,18358,9298
+University of Wyoming,West,0.967759079,NULL,20790,8700
+Upper Iowa University,Midwest,0.649193548,1045,46992,2323
+Ursinus College,Mid Atlantic,0.827134625,1298,70694,1534
+Ursuline College,Midwest,0.824590164,1128,45342,657
+Utah State University,West,0.926318494,1217,20239,20516
+Utica University,Mid Atlantic,0.894415624,NULL,35368,2810
+Valdosta State University,South,0.763699422,1044,20495,8421
+Valley City State University,Midwest,0.814479638,1051,19078,942
+Valparaiso University,Midwest,0.931747334,NULL,55483,2493
+Vanderbilt University,South,0.071428571,1534,76044,7104
+Vanguard University of Southern California,West,0.690092561,1098,47967,1972
+Vassar College,Mid Atlantic,0.201488423,1480,77004,2500
+Villa Maria College,Mid Atlantic,0.755700326,955,31388,448
+Villanova University,Mid Atlantic,0.252437526,1437,75698,7000
+Virginia Commonwealth University,Mid Atlantic,0.927697821,1187,31917,20918
+Virginia Military Institute,Mid Atlantic,0.639122014,1194,32420,1652
+Virginia Polytechnic Institute and State University,Mid Atlantic,0.564654967,1320,27755,29699
+Virginia State University,Mid Atlantic,0.96081379,941,23673,3886
+Virginia Union University,Mid Atlantic,0.937843235,840,26902,1190
+Virginia Wesleyan University,Mid Atlantic,0.863680154,1287,50319,1190
+Visible Music College,South,0.366255144,983,31264,171
+Viterbo University,Midwest,0.774570983,1148,41474,1639
+Wabash College,Midwest,0.615902141,1243,59581,840
+Wagner College,Mid Atlantic,0.81730079,NULL,60374,1562
+Wake Forest University,South,0.251781473,NULL,77231,5465
+Walsh University,Midwest,0.799246502,1147,43398,1635
+Warner Pacific University,West,0.756157635,NULL,31908,406
+Warner University,South,0.531277533,975,35708,762
+Warren Wilson College,South,0.77399651,1285,54084,718
+Wartburg College,Midwest,0.827534791,1141,57479,1505
+Washburn University,Midwest,0.438356164,NULL,20634,3984
+Washington & Jefferson College,Mid Atlantic,0.836825397,1192,64849,1151
+Washington Adventist University,Mid Atlantic,0.617545872,NULL,28100,594
+Washington and Lee University,South,0.188491164,1487,77600,1850
+Washington College,Mid Atlantic,0.698582786,NULL,58648,1010
+Washington State University,West,0.857668847,NULL,20182,23966
+Washington University in St Louis,Midwest,0.130017244,1524,79586,7713
+Wayne State University,Midwest,0.632567025,1155,25657,16530
+Waynesburg University,Mid Atlantic,0.749628161,NULL,39095,1165
+Webb Institute,Mid Atlantic,0.204545455,1463,74330,105
+Webber International University,South,0.274564284,NULL,44152,775
+Webster University,Midwest,0.594483326,1166,44508,2327
+Wellesley College,New England,0.161816521,1468,78036,2383
+Wells College,Mid Atlantic,0.68297185,NULL,47171,341
+Wentworth Institute of Technology,New England,0.895423635,1241,50966,3866
+Wesleyan College,South,0.62164751,1134,36613,574
+Wesleyan University,New England,0.194382796,1426,78735,3250
+West Chester University of Pennsylvania,Mid Atlantic,0.893580599,1165,18257,14152
+West Liberty University,South,0.738480697,1069,22786,1653
+West Texas A & M University,South,0.970398746,1085,20586,7015
+West Virginia State University,Mid Atlantic,0.965528895,NULL,19488,1373
+West Virginia University,Mid Atlantic,0.886459724,1154,22953,18878
+West Virginia Wesleyan College,Mid Atlantic,0.844280861,1070,46028,978
+Western Carolina University,South,0.794198895,1125,18634,9980
+Western Colorado University,West,0.908726488,1143,24456,1722
+Western Connecticut State University,New England,0.848549488,NULL,21432,4028
+Western Illinois University,Midwest,0.724846283,NULL,25774,5268
+Western Kentucky University,South,0.984838043,NULL,22140,12526
+Western Michigan University,Midwest,0.82809102,1122,26409,14286
+Western New England University,New England,0.898825372,1209,53760,2579
+Western Oregon University,West,0.915654039,NULL,23263,3524
+Western Washington University,West,0.960964083,1206,18120,13933
+Westfield State University,New England,0.943510609,1084,24422,3974
+Westminster College,Mid Atlantic,0.821414141,1149,50257,1073
+Westminster College,Midwest,0.966763848,1079,46734,650
+Westminster College,West,0.757311442,1265,53106,1153
+Westmont College,West,0.789675768,1318,65901,1238
+Wheaton College,Midwest,0.862518816,1351,51664,2301
+Wheaton College (Massachusetts),New England,0.820622986,1280,69940,1698
+Wheeling University,South,0.7807361,1057,41796,599
+Whitman College,West,0.589524733,1394,66408,1539
+Whittier College,West,0.824895978,1232,54415,1321
+Whitworth University,West,0.914553753,1187,61562,2293
+Wichita State University,Midwest,0.910574681,1132,20571,10466
+Widener University,Mid Atlantic,0.845252667,1178,57605,2729
+Wilberforce University,Midwest,0.387988937,960,18542,528
+Wilkes University,Mid Atlantic,0.947748196,1150,56058,2134
+Willamette University,West,0.796195652,NULL,67669,1186
+William & Mary,South,0.365436338,1447,40034,6521
+William Carey University,South,0.574468085,1217,23738,1960
+William Jessup University,West,0.777777778,NULL,51573,1195
+William Jewell College,Midwest,0.470042796,1189,49283,779
+William Paterson University of New Jersey,Mid Atlantic,0.832624577,NULL,24404,7165
+William Peace University,South,0.520850368,1165,48527,666
+William Penn University,Midwest,0.576784427,978,38839,1263
+William Woods University,Midwest,0.683029453,NULL,42236,726
+Williams College,New England,0.088258914,NULL,66540,2129
+Williamson College of the Trades,Mid Atlantic,0.456603774,NULL,39225,243
+Wilmington College,Midwest,0.868766404,1051,39177,1027
+Wilson College,Mid Atlantic,0.928677563,1080,36390,664
+Wingate University,South,0.845261012,NULL,52406,2480
+Winona State University,Midwest,0.769072165,1120,22312,5606
+Winston-Salem State University,South,0.814725964,948,20618,4581
+Winthrop University,South,0.639018273,1114,27620,3765
+Wisconsin Lutheran College,Midwest,0.980190756,1192,44582,976
+Wittenberg University,Midwest,0.922677262,1133,54249,1256
+Wofford College,South,0.524477132,1310,63972,1759
+Woodbury University,West,0.630419821,NULL,54015,937
+Worcester Polytechnic Institute,New England,0.602145691,NULL,71962,5134
+Worcester State University,New England,0.893209518,1113,18674,4271
+Wright State University-Main Campus,Midwest,0.962537678,1072,22557,6879
+Xavier University,Midwest,0.840186854,1211,58934,5124
+Xavier University of Louisiana,South,0.954068441,1119,36770,2727
+Yale University,New England,0.05311177,1526,79320,6535
+York College of Pennsylvania,Mid Atlantic,0.776862464,1130,33766,3452
+York University,Midwest,0.617954071,995,31650,435
+Young Harris College,South,0.747567568,NULL,44706,892
+Youngstown State University,Midwest,0.781482584,1080,19279,8306
